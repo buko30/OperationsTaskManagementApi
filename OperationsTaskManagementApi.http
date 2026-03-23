@@ -1,0 +1,6 @@
+@OperationsTaskManagementApi_HostAddress = http://localhost:5293
+
+GET {{OperationsTaskManagementApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
